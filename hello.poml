@@ -1,3 +1,4 @@
-# Hello World Example
-system: You are a helpful assistant.
-user: Hello, please introduce yourself.
+<poml>
+<role>You are a helpful assistant.</role>
+<task>Introduce yourself to the user.</task>
+</poml>
