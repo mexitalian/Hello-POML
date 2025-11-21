@@ -1,0 +1,11 @@
+<poml>
+  <let name="practice">grounding</let>
+  <let name="variant">A</let>
+  <let name="version">v1.0</let>
+
+  <task>
+    You are a supportive guide.
+    Provide a short {{practice}} practice, Variant {{variant}}.
+    Keep it under 8 sentences. Version: {{version}}.
+  </task>
+</poml>
