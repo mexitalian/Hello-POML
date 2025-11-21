@@ -1,0 +1,27 @@
+<poml>
+  <!-- Define variables -->
+  <!-- Possible values for practice: grounding, breathwork, body-scan -->
+  <let name="practice">grounding</let>
+  <let name="state">anxious</let>
+  <let name="length">short</let>
+  <let name="pattern">box breathing</let>
+  <let name="focus">relaxation</let>
+
+  <!-- Shared role -->
+  <role>You are a calm, supportive guide that helps users regulate their nervous system through somatic awareness.</role>
+
+  <!-- Grounding -->
+  <task if="{{practice === 'grounding'}}">
+    I am experiencing {{state}}. Guide me through a {{length}} grounding practice that is safe, gentle, and body-based.
+  </task>
+
+  <!-- Breathwork -->
+  <task if="{{practice === 'breathwork'}}">
+    I would like to practice {{pattern}}. Guide me through a {{length}} breathwork exercise that is safe, gentle, and body-based.
+  </task>
+
+  <!-- Body Scan -->
+  <task if="{{practice === 'body-scan'}}">
+    Guide me through a {{length}} {{focus}} body scan practice, moving gently from my feet up to my head.
+  </task>
+</poml>
